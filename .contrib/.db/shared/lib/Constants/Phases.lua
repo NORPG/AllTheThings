@@ -592,7 +592,7 @@ tw = "",
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《WoW Classic》",
+		en = "WoW Classic",
 		-- #else
 		en = "Classic",
 		-- #endif
@@ -1641,7 +1641,7 @@ PHASE_SIX_SILITHYST = SOD_PHASE_SEVEN;	-- TODO: Confirm this.
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《TBC Classic》",
+		en = "TBC Classic",
 		-- #else
 		en = "The Burning Crusade",
 		-- #endif
@@ -2493,7 +2493,7 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《Wrath Classic》",
+		en = "Wrath Classic",
 		-- #else
 		en = "Wrath of the Lich King",
 		-- #endif
@@ -2955,7 +2955,7 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《Cataclysm Classic》",
+		en = "Cataclysm Classic",
 		-- #else
 		en = "Cataclysm",
 		-- #endif
@@ -3213,7 +3213,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《Mists of Pandaria Classic》",
+		en = "Mists of Pandaria Classic",
 		-- #else
 		en = "Mists of Pandaria",
 		-- #endif
@@ -3777,7 +3777,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《WOD Classic》",
+		en = "WOD Classic",
 		-- #else
 		en = "Warlords of Draenor",
 		-- #endif
@@ -3808,7 +3808,7 @@ WOD_PHASE_THREE = 62;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《Legion Classic》",
+		en = "Legion Classic",
 		-- #else
 		en = "Legion",
 		-- #endif
@@ -3839,7 +3839,7 @@ LEGION_PHASE_THREE = 72;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《BFA Classic》",
+		en = "BFA Classic",
 		-- #else
 		en = "Battle for Azeroth",
 		-- #endif
@@ -3870,7 +3870,7 @@ BFA_PHASE_THREE = 82;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《Shadowlands Classic》",
+		en = "Shadowlands Classic",
 		-- #else
 		en = "Shadowlands",
 		-- #endif
@@ -3901,7 +3901,7 @@ SL_PHASE_THREE = 92;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《Dragonflight Classic》",
+		en = "Dragonflight Classic",
 		-- #else
 		en = "Dragonflight",
 		-- #endif
@@ -3932,7 +3932,7 @@ DF_PHASE_THREE = 102;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "《TWW Classic》",
+		en = "TWW Classic",
 		-- #else
 		en = "The War Within",
 		-- #endif
