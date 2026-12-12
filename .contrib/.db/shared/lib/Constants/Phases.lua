@@ -140,7 +140,7 @@ NEVER_IMPLEMENTED = createPhase({
 		-- pt = "",
 		ru = "Никогда не был доступен игрокам.",
 		cn = "此项玩家永远无法获得。",
-		tw = "此項玩家永遠無法獲得。",
+		tw = "此內容從未對玩家開放。",
 	},
 });
 REMOVED_FROM_GAME = createPhase({
@@ -193,7 +193,7 @@ REAL_MONEY = createPhase({
 		pt = "Saldo Battle.net",
 		ru = "Кошелек Battle.net",
 		cn = "战网点数",
-		tw = "Battle.net 點數",
+		tw = "真實貨幣",
 	},
 	description = {
 		en = "This Thing is locked behind a paywall which requires Battle.net Balance or Real Money.",
@@ -206,7 +206,7 @@ REAL_MONEY = createPhase({
 		-- pt = "",
 		ru = "Может быть скрыто за вложением денег, возможно, игровой магазин, другая игра Blizzard и \"Пригласи Друга\".",
 		cn = "该物品需要付费解锁，需使用战网余额或真实货币购买。",
-		tw = "這被鎖定在付費牆後面，例如遊戲內商店、另一個暴雪產品或招兵買馬召集令。",
+		tw = "此內容需使用 Battle.net 餘額或真實貨幣付費才能解鎖。",
 	},
 	lore = {
 		en = "The act of encouraging the use of real money in any version of the game is widely frowned upon. Participate in this content at your own risk.",
@@ -328,7 +328,7 @@ TRADING_POST = createPhase({
 		-- pt = "",
 		ru = "Эта Штучка доступна в Торговой лавке.",
 		cn = "该物品可在商栈购买。",
-		tw = "該物品可以在貿易站購買",
+		tw = "此內容可透過貿易站取得。",
 	},
 });
 ELITE_PVP_REQUIREMENT = createPhase({
@@ -348,7 +348,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		-- pt = "",
 		ru = "ПвП Элита / Гладиатор",
 		cn = "PvP 精良/角斗士",
-		tw = "PvP 精良/鬥士",
+		tw = "PvP 精英／鬥士",
 	},
 	description = {
 		en = "This can no longer be purchased or unlocked as Transmog unless you have the required PvP Title, required PvP Rating or were in the Top % of that season.",
@@ -361,7 +361,7 @@ ELITE_PVP_REQUIREMENT = createPhase({
 		-- pt = "",
 		ru = "Это больше нельзя будет купить или получить в коллекцию, если у вас нет необходимого PvP титула или если вы не входили в топ % лучших в этом сезоне.",
 		cn = "除非您拥有所需的 PvP 头衔、所需的 PvP 等级或处于该赛季的前 %，否则无法再购买或解锁幻化。",
-		tw = "除非您擁有所需的 PvP 頭銜、所需的 PvP 等級或處於該賽季的前 %，否則無法再購買或解鎖塑形。",
+		tw = "除非您擁有所需的 PvP 頭銜、達到所需的 PvP 積分，或曾於該賽季名列前 %，否則無法再購買此內容或解鎖其塑形。",
 	},
 });
 UNLEARNABLE = createPhase({
@@ -428,7 +428,7 @@ CONDITIONALLY_AVAILABLE = createPhase({
 		-- pt = "",
 		ru = "Это больше не доступно, если вы не знаете кого-то, у кого есть доступ к предметам, используемым для вызова босса.",
 		cn = "除非您认识可以使用用于召唤首领的物品的人，否则这将不再可用。",
-		tw = "除非您認識可以使用用於召喚首領的物品的人，否則這將不再可用。",
+		tw = "除非您認識能取得召喚首領所需物品的人，否則此內容已無法取得。",
 	},
 	lore = {
 		en = "Note: Most Summoning Items can be reobtained if you had them in the past by talking to the respective NPC.",
@@ -441,7 +441,7 @@ CONDITIONALLY_AVAILABLE = createPhase({
 		-- pt = "",
 		ru = "Примечание: Большинство предметов призыва можно получить повторно, если они у Вас были раньше, поговорив с соответствующим NPC.",
 		cn = "注意：如果过去拥有大多数召唤物品，则可以通过与相应的 NPC 交谈来重新获得它们。",
-		tw = "注意：如果過去擁有大多數召喚物品，則可以通過與相應的 NPC 交談來重新獲得它們。",
+		tw = "注意：只要您過去曾擁有，大多數召喚物品都可透過與對應的 NPC 交談重新取得。",
 	},
 });
 
@@ -461,7 +461,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		-- pt = "",
 		ru = "Ордос - Легендарный плащ",
 		cn = "斡耳朵斯 - 传奇披风",
-		tw = "歐朵斯 - 傳奇披風",
+		tw = "歐朵斯－傳說披風",
 	},
 	description = {
 		en = "Only available to players that completed the Legendary Cloak quest chain during Mists of Pandaria, obtained the Legendary Cloak Appearance during MoP: Remix or via the BMAH.",
@@ -474,6 +474,8 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		-- pt = "",
 		ru = "Это доступно только игрокам, которые выполнили цепочку квестов «Легендарный плащ» во время Mists of Pandaria или через BMAH.",
 		cn = "这仅适用于在《熊猫人之谜》完成传奇披风任务链、《熊猫人之谜：幻境新生》获取成就的玩家或通过黑市拍卖行获取。",
+		--todo TW001 old tw = "僅限在《潘達利亞之謎》期間完成傳說披風任務線、在《魔獸世界》混搭再造：潘達利亞之謎取得傳說披風外觀，或透過黑市拍賣場取得者。",	-- TODO: verify it.
+		--todo TW001 new tw = "這僅適用於在《潘達利亞之謎》完成傳奇披風任務鏈、《混搭再造：潘達利亞之謎》取得成就的玩家或通過黑市拍賣行獲得。",
 		tw = "這僅適用於在《潘達利亞之謎》完成傳奇披風任務鏈、《混搭再造：潘達利亞之謎》取得成就的玩家或通過黑市拍賣行獲得。",
 	},
 });
@@ -491,6 +493,8 @@ local defaultDescription = {
 	pt = "Isto não estava disponível até %s de %s.",
 	ru = "Это было недоступно до %s из %s.",
 	cn = "该功能直到 %s 的 %s 才可用。",
+	--todo TW002 old tw = "此內容要到 %s（%s）才開放。",
+	--todo TW002 new tw = "此內容自 %s（%s）開放後才可取得。",
 	tw = "該功能直到 %s 的 %s 才可用。",
 };
 local defaultLore = {
@@ -504,6 +508,8 @@ local defaultLore = {
 	pt = "Se %s de %s estiver ativo no seu servidor, basta ativar esta opção.",
 	ru = "Если %s из %s активен на вашем сервере, просто включите это.",
 	cn = "如果 %s 中的 %s 在您的服务器上处于活动状态，只需将其打开即可。",
+	--todo TW003 old tw = "如果 %s（%s）已在您的伺服器開放，只需開啟此選項即可。",
+	--todo TW003 new tw = "如果你的伺服器已開放 %s（%s），請開啟此選項。",
 	tw = "如果 %s 中的 %s 在您的伺服器上處於啟用狀態，只需將其打開即可。",
 };
 -- #if ANYCLASSIC
@@ -600,7 +606,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C01 old [ANYCLASSIC] cn = "经典怀旧服",	-- TODO: verify it.
+		--todo C01 old [else ANYCLASSIC] cn = "经典旧世",
+		--todo C01 new cn = "经典旧世",
 		cn = "经典旧世",
+		--todo F01 old [ANYCLASSIC] tw = "《魔獸世界》經典版",
+		--todo F01 old [else ANYCLASSIC] tw = "經典版",
+		--todo F01 new tw = "經典版",
 		-- TODO: tw = "",
 	},
 };
@@ -620,6 +632,8 @@ PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "阶段1",
+		--todo TW004 old tw = "階段 1",
+		--todo TW004 new tw = "第1階段",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -633,6 +647,8 @@ PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含熔火之心和奥妮克希亚的巢穴。",
+		--todo TW005 old tw = "包含熔火之心和奧妮克希亞的巢穴。",
+		--todo TW005 new tw = "開放了熔火之心與奧妮克希亞的巢穴。",
 		-- TODO: tw = "",
 	},
 });
@@ -652,7 +668,7 @@ PHASE_ONE_DIREMAUL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "厄运之槌",
-		-- TODO: tw = "",
+		tw = "厄運之槌",
 	},
 	description = {
 		en = "This became available with the %s Phase Release of %s.",
@@ -665,6 +681,8 @@ PHASE_ONE_DIREMAUL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在 %s 的 %s 阶段发布时可用了。",
+		--todo TW006 old tw = "此內容隨 %s 開放（%s）。",
+		--todo TW006 new tw = "此內容自 %s（%s）開放後即可取得。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -678,6 +696,8 @@ PHASE_ONE_DIREMAUL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含厄运之槌。",
+		--todo TW007 old tw = "包含厄運之槌。",
+		--todo TW007 new tw = "開放了厄運之槌。",
 		-- TODO: tw = "",
 	},
 });
@@ -697,6 +717,8 @@ PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "阶段2",
+		--todo TW008 old tw = "階段 2",
+		--todo TW008 new tw = "第2階段",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -710,6 +732,8 @@ PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含世界 PvP 和 PvP 荣誉称号。",
+		--todo TW009 old tw = "包含世界 PvP 與 PvP 榮譽頭銜。",
+		--todo TW009 new tw = "開放了世界 PvP 與 PvP 榮譽頭銜。",
 		-- TODO: tw = "",
 	},
 });
@@ -729,6 +753,8 @@ PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "阶段3",
+		--todo TW010 old tw = "階段 3",
+		--todo TW010 new tw = "第3階段",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -742,6 +768,8 @@ PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含黑翼之巢和完成的雷霆之怒。",
+		--todo TW011 old tw = "包含黑翼之巢，並可完成雷霆之怒的取得任務。",
+		--todo TW011 new tw = "開放了黑翼之巢，也讓玩家可以完成雷霆之怒的任務。",
 		-- TODO: tw = "",
 	},
 });
@@ -765,6 +793,8 @@ PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "阶段4",
+		--todo TW012 old tw = "階段 4",
+		--todo TW012 new tw = "第4階段",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -778,6 +808,8 @@ PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含祖尔格拉布和世界巨龙。",
+		--todo TW013 old tw = "包含祖爾格拉布與 夢魘之龍。",
+		--todo TW013 new tw = "開放了祖爾格拉布與夢魘之龍。",
 		-- TODO: tw = "",
 	},
 });
@@ -799,6 +831,8 @@ PHASE_FIVE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "阶段5",
+		--todo TW014 old tw = "階段 5",
+		--todo TW014 new tw = "第5階段",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -812,6 +846,8 @@ PHASE_FIVE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含安其拉，其前身举办了一场独特的开幕活动。",
+		--todo TW015 old tw = "包含安其拉；其開放前先舉行一場獨特的開門活動。",
+		--todo TW015 new tw = "開放了安其拉，之前有一場特殊的開門事件。",
 		-- TODO: tw = "",
 	},
 });
@@ -833,7 +869,7 @@ PHASE_FIVE_WAR_EFFORT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "安其拉战争活动",
-		-- TODO: tw = "",
+		tw = "安其拉抗戰準備",
 	},
 	description = {
 		en = "This was only available during the Ahn'Qiraj War Effort.",
@@ -846,7 +882,7 @@ PHASE_FIVE_WAR_EFFORT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在安其拉战争期间可用。",
-		-- TODO: tw = "",
+		tw = "此內容僅在安其拉抗戰準備期間開放。",
 	},
 	lore = {
 		en = "If the War Effort has been completed on your server, simply turn this off.",
@@ -859,6 +895,8 @@ PHASE_FIVE_WAR_EFFORT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上的战争行动已经完成，只需将其关闭即可。",
+		--todo TW016 old tw = "如果您伺服器上的抗戰準備已完成，只需關閉此選項。",
+		--todo TW016 new tw = "如果你的伺服器已完成安其拉抗戰準備，請關閉此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -877,6 +915,8 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "大门未开启",
+		--todo TW017 old tw = "大門未開啟",
+		--todo TW017 new tw = "大門尚未開啟",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -890,6 +930,8 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这项功能仅在你们服务器上的圣甲虫领主敲响战锣之前有效。",
+		--todo TW018 old tw = "此內容僅在您所在伺服器的 聖甲蟲領主 敲響甲蟲之鑼之前開放。",
+		--todo TW018 new tw = "此內容僅在你的伺服器上有聖甲蟲領主敲響銅鑼之前開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -903,6 +945,8 @@ PHASE_FIVE_GONG = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上已开启安其拉之门，只需将其关闭即可。",
+		--todo TW019 old tw = "如果您的伺服器已開啟安其拉之門，只需關閉此選項。",
+		--todo TW019 new tw = "如果你的伺服器已開啟安其拉之門，請關閉此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -921,7 +965,7 @@ PHASE_FIVE_WAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "10小时战争",
-		-- TODO: tw = "",
+		tw = "十小時戰爭",
 	},
 	description = {
 		en = "This was only available during the 10 Hour War after the Scarab Lord(s) bang the gong.",
@@ -934,6 +978,8 @@ PHASE_FIVE_WAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在十小时战争期间，圣甲虫领主敲响战锣后方可获得。",
+		--todo TW020 old tw = "此內容僅在 聖甲蟲領主 敲響甲蟲之鑼後的十小時戰爭期間開放。",
+		--todo TW020 new tw = "此內容僅在聖甲蟲領主敲響銅鑼後的十小時戰爭期間開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -947,6 +993,8 @@ PHASE_FIVE_WAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上已开启安其拉之门，只需将其关闭即可。",
+		--todo TW021 old tw = "如果您的伺服器已開啟安其拉之門，只需關閉此選項。",
+		--todo TW021 new tw = "如果你的伺服器已開啟安其拉之門，請關閉此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -966,6 +1014,8 @@ PHASE_FIVE_CATCH_UP = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "追赶",
+		--todo TW022 old tw = "追趕",
+		--todo TW022 new tw = "追趕裝備",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -979,6 +1029,8 @@ PHASE_FIVE_CATCH_UP = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在第五阶段末期推出，目的是为仍在挑战安其拉神殿（AQ40）的玩家提供追赶自然抗性装备。",
+		--todo TW023 old tw = "此內容於第 5 階段末期開放，為仍在攻略安其拉神廟（40 人團隊副本）的玩家提供追趕用自然抗性裝備。",
+		--todo TW023 new tw = "這批自然抗性裝備於第5階段末期推出，供仍在挑戰安其拉神廟（AQ40）的玩家追趕進度。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -992,6 +1044,8 @@ PHASE_FIVE_CATCH_UP = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果追赶模式可用，只需将其打开即可。",
+		--todo TW024 old tw = "如果追趕裝備已開放，只需開啟此選項即可。",
+		--todo TW024 new tw = "如果已能取得追趕裝備，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1011,6 +1065,8 @@ PHASE_SIX = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "阶段6",
+		--todo TW025 old tw = "階段 6",
+		--todo TW025 new tw = "第6階段",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1024,6 +1080,8 @@ PHASE_SIX = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含纳克萨玛斯，它以天灾入侵为标志。",
+		--todo TW026 old tw = "包含納克薩瑪斯；天譴軍團入侵 是其開放前的先聲。",
+		--todo TW026 new tw = "天譴軍團入侵揭開了納克薩瑪斯開放的序幕。",
 		-- TODO: tw = "",
 	},
 });
@@ -1043,7 +1101,7 @@ PHASE_SIX_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天灾入侵",
-		-- TODO: tw = "",
+		tw = "天譴軍團入侵",
 	},
 	description = {
 		en = "This was only available during the Scourge Invasion.",
@@ -1056,6 +1114,8 @@ PHASE_SIX_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在天灾入侵期间可用。",
+		--todo TW027 old tw = "此內容僅在 天譴軍團入侵 期間開放。",
+		--todo TW027 new tw = "此內容僅在天譴軍團入侵期間開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1069,6 +1129,8 @@ PHASE_SIX_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上的天灾入侵已经结束，只需关闭此功能即可。",
+		--todo TW028 old tw = "如果您的伺服器上的 天譴軍團入侵 已經結束，只需關閉此選項即可。",
+		--todo TW028 new tw = "如果你的伺服器已結束天譴軍團入侵，請關閉此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1088,7 +1150,7 @@ PHASE_SIX_SILITHYST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "水晶尘",
-		-- TODO: tw = "",
+		tw = "希利塞斯紅塵",
 	},
 	description = {
 		en = "This was only available during the Silithyst Must Flow World PVP Event.",
@@ -1101,7 +1163,7 @@ PHASE_SIX_SILITHYST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在“水晶尘必须流动”世界 PVP 活动期间可用。",
-		-- TODO: tw = "",
+		tw = "此內容僅在爭奪希利塞斯紅塵的世界 PvP 活動期間開放。",
 	},
 	lore = {
 		en = "If the World PVP Event is available, simply turn this on.",
@@ -1114,6 +1176,8 @@ PHASE_SIX_SILITHYST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果世界 PVP 活动可用，只需将其开启即可。",
+		--todo TW029 old tw = "如果世界 PVP 活動可用，只需將其開啟即可。",
+		--todo TW029 new tw = "如果世界 PvP 活動已開放，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1133,7 +1197,7 @@ PHASE_SIX_CLASSICERA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "经典时代",
-		-- TODO: tw = "",
+		tw = "經典時期",
 	},
 	description = {
 		en = "This was only available after the start of Classic Era.",
@@ -1146,6 +1210,8 @@ PHASE_SIX_CLASSICERA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在经典时代开始后才可用。",
+		--todo TW030 old tw = "此內容僅在經典時期開始後開放。",
+		--todo TW030 new tw = "此內容自經典時期開始後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1159,6 +1225,8 @@ PHASE_SIX_CLASSICERA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果经典时代已经开始，只需打开这个开关即可。",
+		--todo TW031 old tw = "如果經典時期已經開始，只需開啟此選項。",
+		--todo TW031 new tw = "如果經典時期已開始，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1206,6 +1274,8 @@ SOM_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在赛季服期间可用。",
+		--todo TW032 old tw = "這僅在大師賽季期間可用。",
+		--todo TW032 new tw = "此內容僅在大師賽季期間開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1219,6 +1289,8 @@ SOM_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器已启用赛季，只需开启此选项即可。",
+		--todo TW033 old tw = "如果您的伺服器正處於大師賽季，只需開啟此選項即可。",
+		--todo TW033 new tw = "如果你的伺服器正在進行大師賽季，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1235,7 +1307,7 @@ CurrentClassicExpansion = {
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "探索赛季",
-		-- TODO: tw = "",
+		tw = "探索賽季",
 	},
 };
 --- Adjusts a Season of Discovery phase for the active flavor and delegates registration.
@@ -1278,6 +1350,8 @@ SOD_PHASE_ONE = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到探索季第一阶段才推出此功能。",
+		--todo TW034 old tw = "此內容要到探索賽季第一階段才開放。",
+		--todo TW034 new tw = "此內容自探索賽季第1階段起開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1291,6 +1365,8 @@ SOD_PHASE_ONE = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含黑石深渊团队副本、灰谷世界 PvP，等级上限为25级。",
+		--todo TW035 old tw = "包含黑澗深淵團隊副本、梣谷世界 PvP，等級上限為 25 級。",
+		--todo TW035 new tw = "開放了黑澗深淵團隊副本與梣谷世界 PvP，等級上限為 25 級。",
 		-- TODO: tw = "",
 	},
 });
@@ -1323,6 +1399,8 @@ SOD_PHASE_TWO = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "新增了诺莫瑞根团队副本、荆棘谷世界 PvP，并将等级上限提升至40级。",
+		--todo TW036 old tw = "新增了諾姆瑞根團隊副本、荊棘谷世界 PvP，並將等級上限提升至 40 級。",
+		--todo TW036 new tw = "開放了諾姆瑞根團隊副本與荊棘谷世界 PvP，並將等級上限提高至 40 級。",
 		-- TODO: tw = "",
 	},
 });
@@ -1355,6 +1433,8 @@ SOD_PHASE_THREE = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "新增了沉没的神庙副本，并将等级上限提升至50级。",
+		--todo TW037 old tw = "新增沉沒的神廟團隊副本，並將等級上限提升至 50 級。",
+		--todo TW037 new tw = "開放了沉沒的神廟團隊副本，並將等級上限提高至 50 級。",
 		-- TODO: tw = "",
 	},
 });
@@ -1387,6 +1467,8 @@ SOD_PHASE_FOUR = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "新增了熔火之心、奥妮克希亚的巢穴、屠魔峡谷、风暴悬崖和腐烂之痕，并将等级上限提升至60级。",
+		--todo TW038 old tw = "新增熔火之心、奧妮克希亞的巢穴、屠魔峽谷、暴風崖和腐爛之痕，並將等級上限提升至 60 級。",
+		--todo TW038 new tw = "開放了熔火之心、奧妮克希亞的巢穴、屠魔峽谷、暴風崖與腐爛之痕，並將等級上限提高至 60 級。",
 		-- TODO: tw = "",
 	},
 });
@@ -1419,6 +1501,8 @@ SOD_PHASE_FIVE = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括黑翼之巢、祖尔格拉布和新的水晶谷团队副本。",
+		--todo TW039 old tw = "包含黑翼之巢、祖爾格拉布，以及新的水晶谷團隊副本。",
+		--todo TW039 new tw = "開放了黑翼之巢、祖爾格拉布與全新的水晶谷團隊副本。",
 		-- TODO: tw = "",
 	},
 });
@@ -1451,6 +1535,8 @@ SOD_PHASE_SIX = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括安其拉和新的梦魇林地团队副本",
+		--todo TW040 old tw = "包含安其拉和新的夢魘林地團隊副本",
+		--todo TW040 new tw = "開放了安其拉與全新的夢魘林地團隊副本。",
 		-- TODO: tw = "",
 	},
 });
@@ -1483,6 +1569,8 @@ SOD_PHASE_SEVEN = createClassicPhaseForSOD({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括纳克萨玛斯和新的卡拉赞地牢地下城",
+		--todo TW041 old tw = "包含納克薩瑪斯和全新的卡拉贊墓穴地城。",
+		--todo TW041 new tw = "開放了納克薩瑪斯與全新的卡拉贊墓穴地城。",
 		-- TODO: tw = "",
 	},
 });
@@ -1579,7 +1667,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C02 old [ANYCLASSIC] cn = "燃烧的远征怀旧服",	-- TODO: verify it.
+		--todo C02 old [else ANYCLASSIC] cn = "燃烧的远征",
+		--todo C02 new cn = "燃烧的远征",
 		cn = "燃烧的远征",
+		--todo F02 old [ANYCLASSIC] tw = "《燃燒的遠征》經典版",
+		--todo F02 old [else ANYCLASSIC] tw = "燃燒的遠征",
+		--todo F02 new tw = "燃燒的遠征",
 		-- TODO: tw = "",
 	},
 };
@@ -1613,6 +1707,8 @@ TBC_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括卡拉赞、玛瑟里顿巢穴和格鲁尔的巢穴。",
+		--todo TW042 old tw = "包含卡拉贊、瑪瑟里頓的巢穴和戈魯爾之巢。",
+		--todo TW042 new tw = "開放了卡拉贊、瑪瑟里頓的巢穴與戈魯爾之巢。",
 		-- TODO: tw = "",
 	},
 });
@@ -1635,6 +1731,8 @@ TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "黑暗之门开启",
+		--todo TW043 old tw = "黑暗之門開啟",
+		--todo TW043 new tw = "黑暗之門的開啟",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -1648,6 +1746,8 @@ TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅在《燃烧的远征》上线前的黑暗之门开启活动期间可用。",
+		--todo TW044 old tw = "這僅在《燃燒的遠征》上線前的黑暗之門開啟活動期間可用。",
+		--todo TW044 new tw = "此內容僅在《燃燒的遠征》推出前的「黑暗之門的開啟」活動期間開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1661,6 +1761,8 @@ TBC_PHASE_ONE_DARKPORTAL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上已开启黑暗之门，只需将其关闭即可。",
+		--todo TW045 old tw = "如果您的伺服器上已開啟黑暗之門，只需將其關閉即可。",
+		--todo TW045 new tw = "如果你的伺服器已開啟黑暗之門，請關閉此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1694,6 +1796,8 @@ TBC_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含毒蛇神殿洞穴、风暴要塞：眼睛和迅捷德鲁伊飞行形态。",
+		--todo TW046 old tw = "包含毒蛇神殿洞穴、風暴要塞：風暴核心，以及德魯伊的迅捷飛行形態。",
+		--todo TW046 new tw = "開放了毒蛇神殿洞穴、風暴要塞：風暴核心，以及德魯伊的迅捷飛行形態。",
 		-- TODO: tw = "",
 	},
 });
@@ -1714,7 +1818,7 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "奥格瑞拉",
-		-- TODO: tw = "",
+		tw = "歐格利拉",
 	},
 	description = {
 		en = "This became available with the Ogri'la Faction during TBC Classic.",
@@ -1727,6 +1831,8 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在 TBC 经典版中，加入奥格瑞拉阵营后即可获得此功能。",
+		--todo TW047 old tw = "此內容隨《燃燒的遠征》經典版的歐格利拉陣營開放。",
+		--todo TW047 new tw = "此內容隨《燃燒的遠征》經典版的歐格利拉陣營一同開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1740,6 +1846,8 @@ TBC_PHASE_TWO_OGRILA = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上有奥格瑞拉阵营，只需开启此选项即可。",
+		--todo TW048 old tw = "如果您的伺服器已開放歐格利拉陣營，只需開啟此選項即可。",
+		--todo TW048 new tw = "如果你的伺服器已開放歐格利拉陣營，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1760,7 +1868,7 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天空卫队",
-		-- TODO: tw = "",
+		tw = "薩塔禦天者",
 	},
 	description = {
 		en = "This became available with the Skyguard Faction during TBC Classic.",
@@ -1773,6 +1881,8 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在 TBC 经典版中，天空卫队阵营提供了这项功能。",
+		--todo TW049 old tw = "此內容隨《燃燒的遠征》經典版的薩塔禦天者陣營開放。",
+		--todo TW049 new tw = "此內容隨《燃燒的遠征》經典版的薩塔禦天者陣營一同開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1786,6 +1896,8 @@ TBC_PHASE_TWO_SKYGUARD = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上有天空卫队阵营，只需将其开启即可。",
+		--todo TW050 old tw = "如果您的伺服器已開放薩塔禦天者陣營，只需開啟此選項即可。",
+		--todo TW050 new tw = "如果你的伺服器已開放薩塔禦天者陣營，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1820,6 +1932,8 @@ TBC_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "除了绝大多数的终局日常/阵营内容外，还包括海加尔山峰和黑暗神殿。",
+		--todo TW051 old tw = "包含海加爾山之戰和黑暗神廟，以及絕大部分終局每日任務／陣營內容。",
+		--todo TW051 new tw = "開放了海加爾山之戰、黑暗神廟，以及絕大多數滿等日常任務與陣營內容。",
 		-- TODO: tw = "",
 	},
 });
@@ -1840,7 +1954,7 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "灵翼之龙",
-		-- TODO: tw = "",
+		tw = "虛空之翼",
 	},
 	description = {
 		en = "This became available with the Netherwing Faction during TBC Classic.",
@@ -1853,6 +1967,8 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在 TBC 经典版中，加入灵翼之龙阵营后即可获得此功能。",
+		--todo TW052 old tw = "此內容在燃燒的遠征經典版期間隨虛空之翼陣營開放。",
+		--todo TW052 new tw = "此內容隨《燃燒的遠征》經典版的虛空之翼陣營一同開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1866,6 +1982,8 @@ TBC_PHASE_THREE_NETHERWING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上有灵翼之龙阵营，只需将其开启即可。",
+		--todo TW053 old tw = "如果您的伺服器已開放虛空之翼陣營，只需開啟此選項。",
+		--todo TW053 new tw = "如果你的伺服器已開放虛空之翼陣營，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1885,6 +2003,8 @@ TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "战刃优先",
+		--todo TW054 old tw = "戰刃優先",
+		--todo TW054 new tw = "戰刃拾取優先權",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -1898,6 +2018,8 @@ TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这把战刃的使用者做好了准备！",
+		--todo TW055 old tw = "這把戰刃的使用者做好了準備！",
+		--todo TW055 new tw = "戰刃的持有者已經準備好了！",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -1911,6 +2033,8 @@ TBC_PHASE_THREE_GLAIVEPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "由于埃辛诺斯战刃的独特性，而且在分配时，并不总是优先考虑收藏玩家而非追求高难度玩法的玩家，克里夫觉得目前设置一个筛选机制来减少公会内部矛盾是恰当的。\n\n这个筛选机制在巫妖王之怒前夕补丁上线后将默认开启。\n\n如果你确实拥有战刃优先权，只需打开此功能即可。",
+		--todo TW056 old tw = "由於埃辛諾斯的雙刃數量有限，而且分配優先權時，收藏者不一定優先於追求高強度玩法的玩家，Crieve 認為目前提供篩選器以減少公會紛爭是合適的。\n\n此篩選器會在巫妖王之怒前夕更新後預設開啟。\n\n如果您確實有戰刃優先權，只需開啟此選項即可。",
+		--todo TW056 new tw = "埃辛諾斯戰刃稀有，公會分配戰利品時也可能優先考量團隊進度。為了減少公會內的紛爭，Crieve 加入了這個篩選選項。\n\n《巫妖王之怒》前夕更新後，此選項將預設開啟。\n\n如果你有戰刃的拾取優先權，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -1944,6 +2068,8 @@ TBC_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含祖阿曼。",
+		--todo TW057 old tw = "包含祖阿曼。",
+		--todo TW057 new tw = "開放了祖阿曼。",
 		-- TODO: tw = "",
 	},
 });
@@ -1977,6 +2103,8 @@ TBC_PHASE_FIVE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含太阳之井高地和奎尔丹纳斯岛的日常内容。",
+		--todo TW058 old tw = "包含太陽之井高地和奎爾達納斯之島的每日任務內容。",
+		--todo TW058 new tw = "開放了太陽之井高地與奎爾達納斯之島的日常任務。",
 		-- TODO: tw = "",
 	},
 });
@@ -1997,6 +2125,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "圣殿",
+		--todo TW059 old tw = "聖殿",
+		--todo TW059 new tw = "聖所",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -2010,6 +2140,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛上的圣殿建成后，此项才可用。",
+		--todo TW060 old tw = "此內容要等到奎爾達納斯之島上的聖殿完成後才開放。",
+		--todo TW060 new tw = "此內容在奎爾達納斯之島的聖所完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2023,6 +2155,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果破碎残阳已经解锁了圣殿，并且已经开始在您的服务器上建造军械库和传送门，只需开启此功能即可。",
+		--todo TW061 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖聖殿，並已開始推進軍械庫與傳送門的相關進度，只需開啟此選項即可。",
+		--todo TW061 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖聖所，並開始建造軍械庫和傳送門，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2042,7 +2176,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "传送门",
-		-- TODO: tw = "",
+		tw = "傳送門",
 	},
 	description = {
 		en = "This was not available until the Portal on the Isle of Quel'Danas was completed.",
@@ -2055,6 +2189,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛上的传送门建成后，此项才可用。",
+		--todo TW062 old tw = "此內容直到奎爾達納斯之島上的傳送門完成後才開放。",
+		--todo TW062 new tw = "此內容在奎爾達納斯之島的傳送門完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2068,6 +2204,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果破碎残阳已经解锁了服务器上的传送门，只需开启此功能即可。",
+		--todo TW063 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖傳送門，只需開啟此選項即可。",
+		--todo TW063 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖傳送門，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2087,7 +2225,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "军械库",
-		-- TODO: tw = "",
+		tw = "軍械庫",
 	},
 	description = {
 		en = "This was not available until the Armory on the Isle of Quel'Danas was completed.",
@@ -2100,6 +2238,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn ="直到奎尔丹纳斯岛上的军械库建成后，此项才可用。",
+		--todo TW064 old tw = "此內容要等到奎爾達納斯之島上的軍械庫完成後才開放。",
+		--todo TW064 new tw = "此內容在奎爾達納斯之島的軍械庫完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2113,6 +2253,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果破碎残阳已经解锁了军械库，并且已经开始在您的服务器上建造港口和铁砧，只需开启此功能即可。",
+		--todo TW065 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖軍械庫，並已開始推進港口與鐵砧的相關進度，只需開啟此選項即可。",
+		--todo TW065 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖軍械庫，並開始建造港口和鐵砧，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2132,7 +2274,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "铁砧",
-		-- TODO: tw = "",
+		tw = "鐵砧",
 	},
 	description = {
 		en = "This was not available until the Anvil on the Isle of Quel'Danas was completed.",
@@ -2145,6 +2287,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛上的铁砧建成后，此项才可用。",
+		--todo TW066 old tw = "此內容要等到奎爾達納斯之島上的鐵砧完成後才開放。",
+		--todo TW066 new tw = "此內容在奎爾達納斯之島的鐵砧完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2158,6 +2302,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_THREE_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果您的服务器上破碎残阳已经解锁了铁砧，只需开启此功能即可。",
+		--todo TW067 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖鐵砧，只需開啟此選項即可。",
+		--todo TW067 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖鐵砧，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2177,7 +2323,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "港口",
-		-- TODO: tw = "",
+		tw = "港口",
 	},
 	description = {
 		en = "This was not available until the Harbor on the Isle of Quel'Danas was completed.",
@@ -2190,6 +2336,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛港口建成后，此项才可用。",
+		--todo TW068 old tw = "此內容要等到奎爾達納斯之島上的港口完成後才開放。",
+		--todo TW068 new tw = "此內容在奎爾達納斯之島的港口完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2203,6 +2351,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上，破碎残阳攻势已经解锁了港口，并且已经开始对炼金实验室和纪念碑开展相关工作，那就直接把这个打开。",
+		--todo TW069 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖港口，並已開始推進鍊金實驗室與紀念碑的相關進度，只需開啟此選項即可。",
+		--todo TW069 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖港口，並開始建造鍊金實驗室和紀念碑，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2222,7 +2372,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "纪念碑",
-		-- TODO: tw = "",
+		tw = "紀念碑",
 	},
 	description = {
 		en = "This was not available until the Monument on the Isle of Quel'Danas was completed.",
@@ -2235,6 +2385,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛的纪念碑建成，此项才可用。",
+		--todo TW070 old tw = "此內容直到奎爾達納斯之島上的紀念碑完成後才開放。",
+		--todo TW070 new tw = "此內容在奎爾達納斯之島的紀念碑完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2248,6 +2400,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_B = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上，破碎残阳攻势已解锁该纪念碑，直接开启此项即可。",
+		--todo TW071 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖紀念碑，只需開啟此選項即可。",
+		--todo TW071 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖紀念碑，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2267,7 +2421,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "炼金实验室",
-		-- TODO: tw = "",
+		tw = "鍊金實驗室",
 	},
 	description = {
 		en = "This was not available until the Alch Lab on the Isle of Quel'Danas was completed.",
@@ -2280,6 +2434,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "直到奎尔丹纳斯岛的炼金实验室建成，此项才可用。",
+		--todo TW072 old tw = "此內容直到奎爾達納斯之島上的鍊金實驗室完成後才開放。",
+		--todo TW072 new tw = "此內容在奎爾達納斯之島的鍊金實驗室完工後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2293,6 +2449,8 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_FOUR_C = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上，破碎残阳攻势已经解锁了炼金实验室，直接打开此项。",
+		--todo TW073 old tw = "如果破碎之日進攻部隊已在您的伺服器解鎖鍊金實驗室，只需開啟此選項即可。",
+		--todo TW073 new tw = "如果破碎之日進攻部隊已在你的伺服器解鎖鍊金實驗室，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2311,7 +2469,7 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天灾入侵",
-		-- TODO: tw = "",
+		tw = "天譴軍團入侵",
 	},
 	description = {
 		en = "This was only available during the Scourge Invasion.",
@@ -2324,6 +2482,8 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "只有在天灾入侵期间，此项才可用。",
+		--todo TW074 old tw = "此內容僅在 天譴軍團入侵 期間開放。",
+		--todo TW074 new tw = "此內容僅在天譴軍團入侵期間開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2337,6 +2497,8 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "如果在你的服务器上天灾入侵已经结束，直接关闭此项。",
+		--todo TW075 old tw = "如果您伺服器上的 天譴軍團入侵 已結束，只需關閉此選項即可。",
+		--todo TW075 new tw = "如果你的伺服器已結束天譴軍團入侵，請關閉此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2357,7 +2519,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C03 old [ANYCLASSIC] cn = "巫妖王之怒怀旧服",	-- TODO: verify it.
+		--todo C03 old [else ANYCLASSIC] cn = "巫妖王之怒",
+		--todo C03 new cn = "巫妖王之怒",
 		cn = "巫妖王之怒",
+		--todo F03 old [ANYCLASSIC] tw = "巫妖王之怒經典版",
+		--todo F03 old [else ANYCLASSIC] tw = "巫妖王之怒",
+		--todo F03 new tw = "巫妖王之怒",
 		-- TODO: tw = "",
 	},
 };
@@ -2390,6 +2558,8 @@ WRATH_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含纳克萨玛斯、黑曜石圣殿和永恒之眼。",
+		--todo TW076 old tw = "包含納克薩瑪斯、黑曜聖所和永恆之眼。",
+		--todo TW076 new tw = "開放了納克薩瑪斯、黑曜聖所與永恆之眼。",
 		-- TODO: tw = "",
 	},
 });
@@ -2408,7 +2578,7 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "服务器第一",
-		-- TODO: tw = "",
+		tw = "伺服器第一",
 	},
 	description = {
 		en = "This was only available for the first player to do the thing on your realm!",
@@ -2421,6 +2591,8 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这仅对您服务器上首个完成此事的玩家可用！",
+		--todo TW077 old tw = "此內容僅對你所在伺服器中第一位完成該事項的玩家開放！",
+		--todo TW077 new tw = "這只有你所在伺服器第一位達成的玩家能取得！",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2434,6 +2606,8 @@ WRATH_PHASE_ONE_REALM_FIRST = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "但要是你是服务器第一个做到的，那你可真厉害。",
+		--todo TW078 old tw = "不過，如果您拿下了伺服器第一，恭喜您。",
+		--todo TW078 new tw = "如果你拿到了伺服器第一，恭喜你。",
 		-- TODO: tw = "",
 	},
 });
@@ -2466,6 +2640,8 @@ WRATH_PHASE_TWO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含奥杜尔。",
+		--todo TW079 old tw = "包含奧杜亞。",
+		--todo TW079 new tw = "開放了奧杜亞。",
 		-- TODO: tw = "",
 	},
 });
@@ -2485,6 +2661,8 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "锤子优先",
+		--todo TW080 old tw = "錘子優先權",
+		--todo TW080 new tw = "戰錘拾取優先權",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -2498,6 +2676,8 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "持有这把锤子的人很准时！",
+		--todo TW081 old tw = "這把錘子的持有者準時到場了！",
+		--todo TW081 new tw = "這把戰錘的持有者準時到場了！",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2511,6 +2691,8 @@ WRATH_PHASE_TWO_HAMMERPRIO = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "由于这把锤子的独特性，以及优先级并非总是优先给予收藏者而非热衷竞技者，克里夫决定目前设置一个筛选器来减少公会内的纷争，此举是恰当的。\n\n这个筛选器在《大灾变》预补丁之后将默认开启。\n\n如果你确实拥有这把锤子的优先获取权，直接打开此项即可。",
+		--todo TW082 old tw = "由於這把錘子的取得機會有限，而分配優先權時，收藏者也不一定能優先於追求表現與進度的玩家，Crieve 認為目前應提供一個篩選選項，以減少公會內的紛爭。\n\n此篩選選項會在《浩劫與重生》前夕改版後預設開啟。\n\n如果您確實擁有這把錘子的優先取得權，只需開啟此選項即可。",
+		--todo TW082 new tw = "這把戰錘稀有，公會分配戰利品時也可能優先考量團隊進度。為了減少公會內的紛爭，Crieve 加入了這個篩選選項。\n\n《浩劫與重生》前夕更新後，此選項將預設開啟。\n\n如果你有戰錘的拾取優先權，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2543,6 +2725,8 @@ WRATH_PHASE_THREE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含十字军试炼。",
+		--todo TW083 old tw = "包含十字軍試煉。",
+		--todo TW083 new tw = "開放了十字軍試煉。",
 		-- TODO: tw = "",
 	},
 });
@@ -2575,6 +2759,8 @@ WRATH_PHASE_FOUR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含冰冠堡垒。",
+		--todo TW084 old tw = "包含冰冠城塞。",
+		--todo TW084 new tw = "開放了冰冠城塞。",
 		-- TODO: tw = "",
 	},
 });
@@ -2594,6 +2780,8 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "影之哀伤优先",
+		--todo TW085 old tw = "影之哀傷優先權",
+		--todo TW085 new tw = "影之哀傷拾取優先權",
 		-- TODO: tw = "",
 	},
 	description = {
@@ -2607,6 +2795,8 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "获取影之哀伤者可将其提供给尚未拥有该物品的玩家。",
+		--todo TW086 old tw = "影之哀傷的持有者，為所有尚未擁有它的人感到哀傷。",
+		--todo TW086 new tw = "影之哀傷的持有者，替所有還沒有這把武器的人哀傷。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2620,6 +2810,8 @@ WRATH_PHASE_FOUR_SHADOWMOURNE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "由于影之哀伤的唯一性，加上优先级分配时，收藏党并不总能优先于冲进度的玩家，Crieve 认为目前有必要提供一个筛选器，以减少公会内部矛盾。\n\n该筛选器将在大地的裂变前夕版本后默认开启。\n\n如果你确实拥有影之哀伤的拾取优先权，只需将其开启即可。",
+		--todo TW087 old tw = "由於影之哀傷的取得機會有限，而分配優先權時，收藏者也不一定能優先於追求表現與進度的玩家，Crieve 認為目前應提供一個篩選選項，以減少公會內的紛爭。\n\n此篩選選項會在《浩劫與重生》前夕改版後預設開啟。\n\n如果您確實擁有影之哀傷的優先取得權，只需開啟此選項即可。",
+		--todo TW087 new tw = "影之哀傷稀有，公會分配戰利品時也可能優先考量團隊進度。為了減少公會內的紛爭，Crieve 加入了這個篩選選項。\n\n《浩劫與重生》前夕更新後，此選項將預設開啟。\n\n如果你有影之哀傷的拾取優先權，請開啟此選項。",
 		-- TODO: tw = "",
 	},
 });
@@ -2639,7 +2831,7 @@ WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "红玉圣殿",
-		-- TODO: tw = "",
+		tw = "晶紅聖所",
 	},
 	description = {
 		en = "This became available with the release of Ruby Sanctum during Wrath Classic.",
@@ -2652,6 +2844,8 @@ WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在《巫妖王之怒》怀旧服中的红玉圣殿发布时一同推出。",
+		--todo TW088 old tw = "此內容隨《巫妖王之怒》經典版推出晶紅聖所時開放。",
+		--todo TW088 new tw = "此內容隨《巫妖王之怒》經典版的晶紅聖所一同開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2665,6 +2859,8 @@ WRATH_PHASE_FOUR_RUBYSANCTUM = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含红玉圣殿。",
+		--todo TW089 old tw = "包含晶紅聖所。",
+		--todo TW089 new tw = "開放了晶紅聖所。",
 		-- TODO: tw = "",
 	},
 });
@@ -2684,7 +2880,7 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "扎拉赞恩行动",
-		-- TODO: tw = "",
+		tw = "行動：諾姆瑞根與札拉贊恩之死",
 	},
 	description = {
 		en = "This became available with the release of Operation Gnomeregan and Zalazane's Fall during Wrath Classic.",
@@ -2697,6 +2893,8 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在《巫妖王之怒》怀旧服中 “诺莫瑞根行动” 与 “扎拉赞恩的陨落” 发布时推出。",
+		--todo TW090 old tw = "此內容隨《巫妖王之怒》經典版推出「行動：諾姆瑞根」與「札拉贊恩之死」時開放。",
+		--todo TW090 new tw = "此內容隨《巫妖王之怒》經典版的「行動：諾姆瑞根」與「札拉贊恩之死」一同開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2710,6 +2908,8 @@ WRATH_PHASE_FOUR_OPERATION_ZALAZANE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含诺莫瑞根行动和扎拉赞恩的陨落",
+		--todo TW091 old tw = "包含「行動：諾姆瑞根」與「札拉贊恩之死」。",
+		--todo TW091 new tw = "開放了「行動：諾姆瑞根」與「札拉贊恩之死」。",
 		-- TODO: tw = "",
 	},
 });
@@ -2729,6 +2929,8 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "元素动乱",
+		--todo TW092 old tw = "Elemental Unrest",	-- TODO: verify it.
+		--todo TW092 new tw = "元素入侵",	-- TODO: verify it.
 		-- TODO: tw = "",
 	},
 	description = {
@@ -2742,6 +2944,8 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这在《巫妖王之怒》怀旧服期间，随着 “元素动乱（大灾变预补丁事件）” 的发布而推出。",
+		--todo TW093 old tw = "此內容隨巫妖王之怒經典版期間推出的 Elemental Unrest 浩劫與重生前夕活動一同開放。",	-- TODO: verify it.
+		--todo TW093 new tw = "此內容在《浩劫與重生》前夕的元素入侵活動開放。",	-- TODO: verify it.
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2755,6 +2959,8 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "元素动乱前夕事件？",
+		--todo TW094 old tw = "Elemental Unrest 資料片前夕活動？",	-- TODO: verify it.
+		--todo TW094 new tw = "前夕活動「元素入侵」？",	-- TODO: verify it.
 		-- TODO: tw = "",
 	},
 });
@@ -2775,7 +2981,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C04 old [ANYCLASSIC] cn = "大地的裂变怀旧服",	-- TODO: verify it.
+		--todo C04 old [else ANYCLASSIC] cn = "大地的裂变",
+		--todo C04 new cn = "大地的裂变",
 		cn = "大地的裂变",
+		--todo F04 old [ANYCLASSIC] tw = "浩劫與重生經典版",
+		--todo F04 old [else ANYCLASSIC] tw = "浩劫與重生",
+		--todo F04 new tw = "浩劫與重生",
 		-- TODO: tw = "",
 	},
 };
@@ -2808,6 +3020,8 @@ CATA_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括暮光堡垒、四风王座和黑翼血环。",
+		--todo TW095 old tw = "包含暮光堡壘、四風王座和黑翼陷窟。",
+		--todo TW095 new tw = "開放了暮光堡壘、四風王座與黑翼陷窟。",
 		-- TODO: tw = "",
 	},
 });
@@ -2827,7 +3041,7 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "赞达拉的崛起",
-		-- TODO: tw = "",
+		tw = "贊達拉崛起",
 	},
 	description = {
 		en = "This was not available until the Rise of the Zandalari during Cataclysm Classic.",
@@ -2840,6 +3054,8 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服“赞达拉的崛起”内容推出之前，这些是无法获取/使用的。 "
+		--todo TW096 old tw = "此內容直到《浩劫與重生》經典版推出「贊達拉崛起」更新後才開放。",
+		--todo TW096 new tw = "此內容自《浩劫與重生》經典版推出「贊達拉崛起」後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2853,6 +3069,8 @@ CATA_PHASE_RISE_OF_THE_ZANDALARI = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括祖阿曼和祖尔格拉布英雄难度地下城。",
+		--todo TW097 old tw = "包含祖阿曼和祖爾格拉布英雄地城。",
+		--todo TW097 new tw = "開放了英雄難度的祖阿曼與祖爾格拉布地城。",
 		-- TODO: tw = "",
 	},
 });
@@ -2873,7 +3091,7 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "熔火前线",
-		-- TODO: tw = "",
+		tw = "熔岩前線",
 	},
 	description = {
 		en = "This was not available until the Molten Front became available during Cataclysm Classic.",
@@ -2886,6 +3104,8 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服中，直到熔火前线开放，这个才可用。",
+		--todo TW098 old tw = "此內容直到《浩劫與重生》經典版開放熔岩前線後才開放。",
+		--todo TW098 new tw = "此內容自《浩劫與重生》經典版的熔岩前線開放後才可取得。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2899,6 +3119,8 @@ CATA_PHASE_MOLTEN_FRONT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含熔火前线日常任务。",
+		--todo TW099 old tw = "包含熔岩前線的每日任務。",
+		--todo TW099 new tw = "開放了熔岩前線的日常任務。",
 		-- TODO: tw = "",
 	},
 });
@@ -2918,7 +3140,7 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "火焰的愤怒",
-		-- TODO: tw = "",
+		tw = "怒戰火源之界",
 	},
 	description = {
 		en = "This was not available until the Rage of the Firelands during Cataclysm Classic.",
@@ -2931,6 +3153,8 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服中，直到火焰的愤怒内容上线，这个才可用。",
+		--todo TW100 old tw = "此內容直到《浩劫與重生》經典版推出「怒戰火源之界」更新後才開放。",
+		--todo TW100 new tw = "此內容自《浩劫與重生》經典版推出「怒戰火源之界」後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2944,6 +3168,8 @@ CATA_PHASE_RAGE_OF_THE_FIRELANDS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含火源之地。",
+		--todo TW101 old tw = "包含火源之界。",
+		--todo TW101 new tw = "開放了火源之界。",
 		-- TODO: tw = "",
 	},
 });
@@ -2963,7 +3189,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "暮光审判",
-		-- TODO: tw = "",
+		tw = "暮光之時",
 	},
 	description = {
 		en = "This was not available until the Hour of Twilight during Cataclysm Classic.",
@@ -2976,6 +3202,8 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "在《大灾变》经典服中，直到 “暮光审判”（版本更新）时，这个才可用。",
+		--todo TW102 old tw = "此內容直到《浩劫與重生》經典版推出「暮光之時」更新後才開放。",
+		--todo TW102 new tw = "此內容自《浩劫與重生》經典版推出「暮光之時」後才開放。",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -2989,6 +3217,8 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含巨龙之魂。",
+		--todo TW103 old tw = "包含巨龍之魂。",
+		--todo TW103 new tw = "開放了巨龍之魂。",
 		-- TODO: tw = "",
 	},
 });
@@ -3009,7 +3239,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C05 old [ANYCLASSIC] cn = "熊猫人之谜怀旧服",	-- TODO: verify it.
+		--todo C05 old [else ANYCLASSIC] cn = "熊猫人之谜",
+		--todo C05 new cn = "熊猫人之谜",
 		cn = "熊猫人之谜",
+		--todo F05 old [ANYCLASSIC] tw = "潘達利亞之謎經典版",
+		--todo F05 old [else ANYCLASSIC] tw = "潘達利亞之謎",
+		--todo F05 new tw = "潘達利亞之謎",
 		-- TODO: tw = "",
 	},
 };
@@ -3043,6 +3279,8 @@ MOP_PHASE_ONE = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含85级的塞拉摩的沦陷场景战役以及更新后的天赋系统。",
+		--todo TW104 old tw = "包含 85 級的塞拉摩攻防戰事件與更新後的天賦系統。",
+		--todo TW104 new tw = "開放了 85 級事件「塞拉摩攻防戰」與更新後的天賦系統。",
 		-- TODO: tw = "",
 	},
 });
@@ -3068,7 +3306,7 @@ MOP_PHASE_ONE_MOGUSHAN_VAULTS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "魔古山宝库",
-		-- TODO: tw = "",
+		tw = "魔古山寶庫",
 	},
 	lore = {
 		en = "Included Mogu'shan Vaults.",
@@ -3081,6 +3319,8 @@ MOP_PHASE_ONE_MOGUSHAN_VAULTS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含魔古山宝库。",
+		--todo TW105 old tw = "包含魔古山寶庫。",
+		--todo TW105 new tw = "開放了魔古山寶庫。",
 		-- TODO: tw = "",
 	},
 });
@@ -3106,7 +3346,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_MSV = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（魔古山宝库）",
-		-- TODO: tw = "",
+		tw = "天尊地城（魔古山寶庫）",
 	},
 	lore = {
 		en = "Included Celestial Dungeons with MSV loot.",
@@ -3119,6 +3359,8 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_MSV = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含掉落魔古山宝库（MSV）战利品的天神地下城。",
+		--todo TW106 old tw = "包含提供魔古山寶庫（MSV）戰利品的天尊地城。",
+		--todo TW106 new tw = "開放了可取得魔古山寶庫戰利品的天尊地城。",
 		-- TODO: tw = "",
 	},
 });
@@ -3144,7 +3386,7 @@ MOP_PHASE_ONE_HEART_OF_FEAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "恐惧之心",
-		-- TODO: tw = "",
+		tw = "恐懼之心",
 	},
 	lore = {
 		en = "Included Heart of Fear.",
@@ -3157,6 +3399,8 @@ MOP_PHASE_ONE_HEART_OF_FEAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含恐惧之心。",
+		--todo TW107 old tw = "包含恐懼之心。",
+		--todo TW107 new tw = "開放了恐懼之心。",
 		-- TODO: tw = "",
 	},
 });
@@ -3182,6 +3426,8 @@ MOP_PHASE_ONE_SHA_OF_ANGER_TIER_14 = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "怒之煞（套装可获取）",
+		--todo TW108 old tw = "憤怒之煞（可取得套裝）",
+		--todo TW108 new tw = "憤怒之煞（套裝可取得）",
 		-- TODO: tw = "",
 	},
 	lore = {
@@ -3195,6 +3441,8 @@ MOP_PHASE_ONE_SHA_OF_ANGER_TIER_14 = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含怒之煞掉落的 T14套装。",
+		--todo TW109 old tw = "包含憤怒之煞掉落的 T14 裝備。",
+		--todo TW109 new tw = "憤怒之煞開始掉落 T14 套裝。",
 		-- TODO: tw = "",
 	},
 });
@@ -3220,7 +3468,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_HOF = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（恐惧之心）",
-		-- TODO: tw = "",
+		tw = "天尊地城（恐懼之心）",
 	},
 	lore = {
 		en = "Included Heart of Fear LFR gear for Celestial Dungeons.",
@@ -3233,6 +3481,8 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_HOF = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含用于天神地下城的恐惧之心随机团队副本装备。",
+		--todo TW110 old tw = "包含可從天尊地城取得的恐懼之心團隊搜尋器難度裝備。",
+		--todo TW110 new tw = "天尊地城新增了恐懼之心的團隊搜尋器難度裝備。",
 		-- TODO: tw = "",
 	},
 });
@@ -3258,7 +3508,7 @@ MOP_PHASE_ONE_TERRACE_OF_ENDLESS_SPRINGS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "永春台",
-		-- TODO: tw = "",
+		tw = "豐泉台",
 	},
 	lore = {
 		en = "Included Terrace of Endless Springs.",
@@ -3271,6 +3521,8 @@ MOP_PHASE_ONE_TERRACE_OF_ENDLESS_SPRINGS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含永春台。",
+		--todo TW111 old tw = "包含豐泉台。",
+		--todo TW111 new tw = "開放了豐泉台。",
 		-- TODO: tw = "",
 	},
 });
@@ -3296,7 +3548,7 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_TOES = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（永春台）",
-		-- TODO: tw = "",
+		tw = "天尊地城（豐泉台）",
 	},
 	lore = {
 		en = "Included Terrace of Endless Springs LFR gear for Celestial Dungeons.",
@@ -3309,6 +3561,8 @@ MOP_PHASE_ONE_CELESTIAL_DUNGEONS_TOES = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含用于天神地下城的永春台随机团队副本装备。",
+		--todo TW112 old tw = "為天尊地城加入豐泉台的團隊搜尋器難度裝備。",
+		--todo TW112 new tw = "天尊地城新增了豐泉台的團隊搜尋器難度裝備。",
 		-- TODO: tw = "",
 	},
 });
@@ -3329,7 +3583,7 @@ MOP_PHASE_LANDFALL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "夺岛奇兵",
-		-- TODO: tw = "",
+		tw = "火線登陸",
 	},
 	lore = {
 		en = "Includes the Pandaria Campaign quest line in Krasarang Wilds and the Brawler's Guild.",
@@ -3342,6 +3596,8 @@ MOP_PHASE_LANDFALL = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括卡桑琅丛林的潘达利亚战役任务线以及搏击俱乐部。",
+		--todo TW113 old tw = "包含喀撒朗蠻荒的潘達利亞戰役任務線，以及鬥陣俱樂部。",
+		--todo TW113 new tw = "包含喀撒朗蠻荒的潘達利亞戰役任務線與鬥陣俱樂部。",
 		-- TODO: tw = "",
 	},
 });
@@ -3362,7 +3618,7 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "雷神再临",
-		-- TODO: tw = "",
+		tw = "雷王再臨",
 	},
 	lore = {
 		en = "Included Throne of Thunder, the Isle of Giants, and the Isle of Thunder.",
@@ -3375,6 +3631,8 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包括雷电王座、巨兽岛和雷神岛。",
+		--todo TW114 old tw = "包含雷霆王座、巨獸島及雷王島。",
+		--todo TW114 new tw = "開放了雷霆王座、巨獸島與雷王島。",
 		-- TODO: tw = "",
 	},
 });
@@ -3400,7 +3658,7 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（雷电王座）",
-		-- TODO: tw = "",
+		tw = "天尊地城（雷霆王座）",
 	},
 	lore = {
 		en = "Included Throne of Thunder LFR gear for Celestial Dungeons.",
@@ -3413,6 +3671,8 @@ MOP_PHASE_RISE_OF_THE_THUNDER_KING_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含适用于天神地下城的雷电王座随机团队难度装备。",
+		--todo TW115 old tw = "包含可從天尊地城取得的雷霆王座團隊搜尋器難度裝備。",
+		--todo TW115 new tw = "天尊地城新增了雷霆王座的團隊搜尋器難度裝備。",
 		-- TODO: tw = "",
 	},
 });
@@ -3433,7 +3693,7 @@ MOP_PHASE_ESCALATION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "绝地反击",
-		-- TODO: tw = "",
+		tw = "一觸即發",
 	},
 	lore = {
 		en = "Included Heroic Scenarios, Battlefield: Barrens Scenario, Deepwind Gorge, and the Tiger's Peak arena.",
@@ -3446,6 +3706,8 @@ MOP_PHASE_ESCALATION = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含英雄场景战役、战场：贫瘠之地场景战役、深风峡谷以及虎踞峰竞技场。",
+		--todo TW116 old tw = "包含英雄事件、「戰場：貧瘠之地」、深風峽谷，以及猛虎峰競技場。",
+		--todo TW116 new tw = "開放了英雄事件、世界事件「戰場：貧瘠之地」、深風峽谷戰場與猛虎峰競技場。",
 		-- TODO: tw = "",
 	},
 });
@@ -3466,7 +3728,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "决战奥格瑞玛",
-		-- TODO: tw = "",
+		tw = "圍攻奧格瑪",
 	},
 	lore = {
 		en = "Included Siege of Orgrimmar and the Timeless Isle.",
@@ -3479,6 +3741,8 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含围攻奥格瑞玛和永恒岛。",
+		--todo TW117 old tw = "包含圍攻奧格瑪及永恆之島。",
+		--todo TW117 new tw = "開放了圍攻奧格瑪與永恆之島。",
 		-- TODO: tw = "",
 	},
 });
@@ -3504,7 +3768,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "天神地下城（围攻奥格瑞玛）",
-		-- TODO: tw = "",
+		tw = "天尊地城（圍攻奧格瑪）",
 	},
 	lore = {
 		en = "Included Siege of Orgrimmar LFR gear for Celestial Dungeons.",
@@ -3517,6 +3781,8 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "包含用于天神地下城的围攻奥格瑞玛随机团队副本装备。",
+		--todo TW118 old tw = "包含可從天尊地城取得的圍攻奧格瑪團隊搜尋器難度裝備。",
+		--todo TW118 new tw = "天尊地城新增了圍攻奧格瑪的團隊搜尋器難度裝備。",
 		-- TODO: tw = "",
 	},
 });
@@ -3537,7 +3803,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C06 old [ANYCLASSIC] cn = "德拉诺之王怀旧服",	-- TODO: verify it.
+		--todo C06 old [else ANYCLASSIC] cn = "德拉诺之王",
+		--todo C06 new cn = "德拉诺之王",
 		cn = "德拉诺之王",
+		--todo F06 old [ANYCLASSIC] tw = "德拉諾之霸經典版",	-- TODO: verify it.
+		--todo F06 old [else ANYCLASSIC] tw = "德拉諾之霸",
+		--todo F06 new tw = "德拉諾之霸",
 		-- TODO: tw = "",
 	},
 };
@@ -3562,7 +3834,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C07 old [ANYCLASSIC] cn = "军团再临怀旧服",	-- TODO: verify it.
+		--todo C07 old [else ANYCLASSIC] cn = "军团再临",
+		--todo C07 new cn = "军团再临",
 		cn = "军团再临",
+		--todo F07 old [ANYCLASSIC] tw = "軍臨天下經典版",	-- TODO: verify it.
+		--todo F07 old [else ANYCLASSIC] tw = "軍臨天下",
+		--todo F07 new tw = "軍臨天下",
 		-- TODO: tw = "",
 	},
 };
@@ -3587,7 +3865,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C08 old [ANYCLASSIC] cn = "争霸艾泽拉斯怀旧服",	-- TODO: verify it.
+		--todo C08 old [else ANYCLASSIC] cn = "争霸艾泽拉斯",
+		--todo C08 new cn = "争霸艾泽拉斯",
 		cn = "争霸艾泽拉斯",
+		--todo F08 old [ANYCLASSIC] tw = "決戰艾澤拉斯經典版",	-- TODO: verify it.
+		--todo F08 old [else ANYCLASSIC] tw = "決戰艾澤拉斯",
+		--todo F08 new tw = "決戰艾澤拉斯",
 		-- TODO: tw = "",
 	},
 };
@@ -3612,7 +3896,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C09 old [ANYCLASSIC] cn = "暗影国度怀旧服",	-- TODO: verify it.
+		--todo C09 old [else ANYCLASSIC] cn = "暗影国度",
+		--todo C09 new cn = "暗影国度",
 		cn = "暗影国度",
+		--todo F09 old [ANYCLASSIC] tw = "暗影之境經典版",	-- TODO: verify it.
+		--todo F09 old [else ANYCLASSIC] tw = "暗影之境",
+		--todo F09 new tw = "暗影之境",
 		-- TODO: tw = "",
 	},
 };
@@ -3637,7 +3927,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C10 old [ANYCLASSIC] cn = "巨龙时代怀旧服",	-- TODO: verify it.
+		--todo C10 old [else ANYCLASSIC] cn = "巨龙时代",
+		--todo C10 new cn = "巨龙时代",
 		cn = "巨龙时代",
+		--todo F10 old [ANYCLASSIC] tw = "巨龍崛起經典版",	-- TODO: verify it.
+		--todo F10 old [else ANYCLASSIC] tw = "巨龍崛起",
+		--todo F10 new tw = "巨龍崛起",
 		-- TODO: tw = "",
 	},
 };
@@ -3662,7 +3958,13 @@ CurrentClassicExpansion = {
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
+		--todo C11 old [ANYCLASSIC] cn = "地心之战怀旧服",	-- TODO: verify it.
+		--todo C11 old [else ANYCLASSIC] cn = "地心之战",
+		--todo C11 new cn = "地心之战",
 		cn = "地心之战",
+		--todo F11 old [ANYCLASSIC] tw = "地心之戰經典版",	-- TODO: verify it.
+		--todo F11 old [else ANYCLASSIC] tw = "地心之戰",
+		--todo F11 new tw = "地心之戰",
 		-- TODO: tw = "",
 	},
 };
