@@ -592,7 +592,7 @@ tw = "",
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "WoW Classic",
+		en = "《WoW Classic》",
 		-- #else
 		en = "Classic",
 		-- #endif
@@ -1641,7 +1641,7 @@ PHASE_SIX_SILITHYST = SOD_PHASE_SEVEN;	-- TODO: Confirm this.
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "TBC Classic",
+		en = "《TBC Classic》",
 		-- #else
 		en = "The Burning Crusade",
 		-- #endif
@@ -2493,7 +2493,7 @@ TBC_PHASE_FIVE_SCOURGE_INVASION = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "Wrath Classic",
+		en = "《Wrath Classic》",
 		-- #else
 		en = "Wrath of the Lich King",
 		-- #endif
@@ -2509,7 +2509,7 @@ CurrentClassicExpansion = {
 		--todo C03 old [else ANYCLASSIC] cn = "巫妖王之怒",
 		--todo C03 new cn = "巫妖王之怒",
 		cn = "巫妖王之怒",
-		--todo F03 old [ANYCLASSIC] tw = "巫妖王之怒經典版",
+		--todo F03 old [ANYCLASSIC] tw = "《巫妖王之怒》經典版",
 		--todo F03 old [else ANYCLASSIC] tw = "巫妖王之怒",
 		--todo F03 new tw = "巫妖王之怒",
 		-- TODO: tw = "",
@@ -2955,7 +2955,7 @@ WRATH_PHASE_FOUR_ELEMENTAL_INVASION = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "Cataclysm Classic",
+		en = "《Cataclysm Classic》",
 		-- #else
 		en = "Cataclysm",
 		-- #endif
@@ -2971,7 +2971,7 @@ CurrentClassicExpansion = {
 		--todo C04 old [else ANYCLASSIC] cn = "大地的裂变",
 		--todo C04 new cn = "大地的裂变",
 		cn = "大地的裂变",
-		--todo F04 old [ANYCLASSIC] tw = "浩劫與重生經典版",
+		--todo F04 old [ANYCLASSIC] tw = "《浩劫與重生》經典版",
 		--todo F04 old [else ANYCLASSIC] tw = "浩劫與重生",
 		--todo F04 new tw = "浩劫與重生",
 		-- TODO: tw = "",
@@ -3213,7 +3213,7 @@ CATA_PHASE_HOUR_OF_TWILIGHT = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "Mists of Pandaria Classic",
+		en = "《Mists of Pandaria Classic》",
 		-- #else
 		en = "Mists of Pandaria",
 		-- #endif
@@ -3229,7 +3229,7 @@ CurrentClassicExpansion = {
 		--todo C05 old [else ANYCLASSIC] cn = "熊猫人之谜",
 		--todo C05 new cn = "熊猫人之谜",
 		cn = "熊猫人之谜",
-		--todo F05 old [ANYCLASSIC] tw = "潘達利亞之謎經典版",
+		--todo F05 old [ANYCLASSIC] tw = "《潘達利亞之謎》經典版",
 		--todo F05 old [else ANYCLASSIC] tw = "潘達利亞之謎",
 		--todo F05 new tw = "潘達利亞之謎",
 		-- TODO: tw = "",
@@ -3777,7 +3777,7 @@ MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS = createClassicPhase({
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "WOD Classic",
+		en = "《WOD Classic》",
 		-- #else
 		en = "Warlords of Draenor",
 		-- #endif
@@ -3793,7 +3793,7 @@ CurrentClassicExpansion = {
 		--todo C06 old [else ANYCLASSIC] cn = "德拉诺之王",
 		--todo C06 new cn = "德拉诺之王",
 		cn = "德拉诺之王",
-		--todo F06 old [ANYCLASSIC] tw = "德拉諾之霸經典版",	-- TODO: verify it.
+		--todo F06 old [ANYCLASSIC] tw = "《德拉諾之霸》經典版",	-- TODO: verify it.
 		--todo F06 old [else ANYCLASSIC] tw = "德拉諾之霸",
 		--todo F06 new tw = "德拉諾之霸",
 		-- TODO: tw = "",
@@ -3808,7 +3808,7 @@ WOD_PHASE_THREE = 62;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "Legion Classic",
+		en = "《Legion Classic》",
 		-- #else
 		en = "Legion",
 		-- #endif
@@ -3824,7 +3824,7 @@ CurrentClassicExpansion = {
 		--todo C07 old [else ANYCLASSIC] cn = "军团再临",
 		--todo C07 new cn = "军团再临",
 		cn = "军团再临",
-		--todo F07 old [ANYCLASSIC] tw = "軍臨天下經典版",	-- TODO: verify it.
+		--todo F07 old [ANYCLASSIC] tw = "《軍臨天下》經典版",	-- TODO: verify it.
 		--todo F07 old [else ANYCLASSIC] tw = "軍臨天下",
 		--todo F07 new tw = "軍臨天下",
 		-- TODO: tw = "",
@@ -3839,7 +3839,7 @@ LEGION_PHASE_THREE = 72;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "BFA Classic",
+		en = "《BFA Classic》",
 		-- #else
 		en = "Battle for Azeroth",
 		-- #endif
@@ -3855,7 +3855,7 @@ CurrentClassicExpansion = {
 		--todo C08 old [else ANYCLASSIC] cn = "争霸艾泽拉斯",
 		--todo C08 new cn = "争霸艾泽拉斯",
 		cn = "争霸艾泽拉斯",
-		--todo F08 old [ANYCLASSIC] tw = "決戰艾澤拉斯經典版",	-- TODO: verify it.
+		--todo F08 old [ANYCLASSIC] tw = "《決戰艾澤拉斯》經典版",	-- TODO: verify it.
 		--todo F08 old [else ANYCLASSIC] tw = "決戰艾澤拉斯",
 		--todo F08 new tw = "決戰艾澤拉斯",
 		-- TODO: tw = "",
@@ -3870,7 +3870,7 @@ BFA_PHASE_THREE = 82;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "Shadowlands Classic",
+		en = "《Shadowlands Classic》",
 		-- #else
 		en = "Shadowlands",
 		-- #endif
@@ -3886,7 +3886,7 @@ CurrentClassicExpansion = {
 		--todo C09 old [else ANYCLASSIC] cn = "暗影国度",
 		--todo C09 new cn = "暗影国度",
 		cn = "暗影国度",
-		--todo F09 old [ANYCLASSIC] tw = "暗影之境經典版",	-- TODO: verify it.
+		--todo F09 old [ANYCLASSIC] tw = "《暗影之境》經典版",	-- TODO: verify it.
 		--todo F09 old [else ANYCLASSIC] tw = "暗影之境",
 		--todo F09 new tw = "暗影之境",
 		-- TODO: tw = "",
@@ -3901,7 +3901,7 @@ SL_PHASE_THREE = 92;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "Dragonflight Classic",
+		en = "《Dragonflight Classic》",
 		-- #else
 		en = "Dragonflight",
 		-- #endif
@@ -3917,7 +3917,7 @@ CurrentClassicExpansion = {
 		--todo C10 old [else ANYCLASSIC] cn = "巨龙时代",
 		--todo C10 new cn = "巨龙时代",
 		cn = "巨龙时代",
-		--todo F10 old [ANYCLASSIC] tw = "巨龍崛起經典版",	-- TODO: verify it.
+		--todo F10 old [ANYCLASSIC] tw = "《巨龍崛起》經典版",	-- TODO: verify it.
 		--todo F10 old [else ANYCLASSIC] tw = "巨龍崛起",
 		--todo F10 new tw = "巨龍崛起",
 		-- TODO: tw = "",
@@ -3932,7 +3932,7 @@ DF_PHASE_THREE = 102;
 CurrentClassicExpansion = {
 	text = {
 		-- #if ANYCLASSIC
-		en = "TWW Classic",
+		en = "《TWW Classic》",
 		-- #else
 		en = "The War Within",
 		-- #endif
@@ -3948,7 +3948,7 @@ CurrentClassicExpansion = {
 		--todo C11 old [else ANYCLASSIC] cn = "地心之战",
 		--todo C11 new cn = "地心之战",
 		cn = "地心之战",
-		--todo F11 old [ANYCLASSIC] tw = "地心之戰經典版",	-- TODO: verify it.
+		--todo F11 old [ANYCLASSIC] tw = "《地心之戰》經典版",	-- TODO: verify it.
 		--todo F11 old [else ANYCLASSIC] tw = "地心之戰",
 		--todo F11 new tw = "地心之戰",
 		-- TODO: tw = "",
