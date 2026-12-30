@@ -1,0 +1,85 @@
+# Compare real Windows outputs without running Release or updating .tools.
+# A push trigger lets a fork validate the workflow before it reaches master.
+name: Parser runtime comparison
+
+on:
+  push:
+    branches: ['**']
+    paths:
+      - '.contrib/src/Parser/**'
+      - '.contrib/src/Shared/**'
+      - '.contrib/src/MiniJSON/**'
+      - '.contrib/src/Json/**'
+      - '.contrib/.tools/Parser.exe'
+      - '.github/workflows/ParserComparison.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # Keep all six copies of one flavor on the same runner, with the same
+  # language, clock and CPU count. One failure must not cancel other flavors.
+  windows:
+    name: Windows x64 (${{ matrix.flavor }})
+    runs-on: windows-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        flavor: [Standard, Vanilla, VanillaSOD, TBC, Wrath, Cata, Mists, Camelot]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.x'
+          dotnet-quality: 'ga'
+      - name: Run the deployed, rebuilt Framework and .NET 10 Parsers
+        shell: pwsh
+        run: |
+          & .contrib/src/Parser/tests/compare/Invoke-ParserRuns.ps1 -Flavor '${{ matrix.flavor }}' `
+            -OutputDirectory "$env:RUNNER_TEMP/comparison"
+
+      # Preserve logs even for a partial run. Only successful jobs reach the
+      # comparison, where the eight disjoint output paths are combined.
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: windows-parser-${{ matrix.flavor }}
+          path: ${{ runner.temp }}/comparison
+          if-no-files-found: error
+          retention-days: 5
+          overwrite: true
+
+  # Run the addon's Lua 5.1 checks against the Windows output on a
+  # case-sensitive filesystem. Classic Era also needs VanillaSOD's files.
+  compare:
+    name: Compare Windows databases with Lua 5.1
+    needs: windows
+    runs-on: ubuntu-26.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: windows-parser-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/comparison
+      - name: Check files, database references and Lua data
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends lua5.1
+          python3 -B -m unittest discover -s .contrib/src/Parser/tests/compare
+          python3 .contrib/src/Parser/tests/compare/compare.py "$RUNNER_TEMP/comparison"
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: parser-comparison
+          path: ${{ runner.temp }}/comparison/summary
+          if-no-files-found: error
+          retention-days: 5
+          overwrite: true

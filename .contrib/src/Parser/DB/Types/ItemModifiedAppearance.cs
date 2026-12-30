@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using System.Runtime.Remoting.Channels;
 
 namespace ATT.DB.Types
 {
 	/// <summary>
+	/// Maps Wago appearance rows to the source, item and modifier IDs exported by Parser.
 	/// https://wago.tools/db2/ItemModifiedAppearance
 	/// </summary>
 	[DataModule]

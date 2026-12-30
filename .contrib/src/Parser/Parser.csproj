@@ -1,16 +1,22 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <!-- ParserNet10 must be visible during restore to build the same sources for either runtime. -->
   <PropertyGroup>
     <Platforms>x64</Platforms>
     <Platform>x64</Platform>
     <PlatformTarget>x64</PlatformTarget>
     <TargetFramework>net481</TargetFramework>
+    <TargetFramework Condition="'$(ParserNet10)' == 'true'">net10.0</TargetFramework>
+    <!-- The shared JSON default changes with the target. Hold it constant for the comparison. -->
+    <AttJsonBackend Condition="'$(AttJsonBackend)' == ''">MiniJson</AttJsonBackend>
     <!-- CsvHelper's reader options have init-only setters, introduced in C# 9. -->
     <LangVersion>9.0</LangVersion>
     <OutputType>Exe</OutputType>
     <StartupObject>ATT.Program</StartupObject>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <OutputPath>..\..\.tools\</OutputPath>
-    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath Condition="'$(TargetFramework)' == 'net481'">..\..\.tools\</OutputPath>
+    <AppendTargetFrameworkToOutputPath Condition="'$(TargetFramework)' == 'net481'">false</AppendTargetFrameworkToOutputPath>
+    <!-- The native .NET 10 launcher cannot replace the managed EXE read by CSVCleaner. -->
+    <OutputPath Condition="'$(TargetFramework)' == 'net10.0'">..\..\.builds\Parser\$(Configuration)\</OutputPath>
     <ApplicationIcon>..\..\assets\att_logo_128_new_jrX_icon.ico</ApplicationIcon>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
@@ -25,7 +31,8 @@
     <Compile Remove="tests\**\*.cs" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="System.Net.Http" />
+    <!-- Modern .NET already provides HttpClient in the shared framework. -->
+    <Reference Include="System.Net.Http" Condition="'$(TargetFramework)' == 'net481'" />
     <PackageReference Include="KeraLua" />
     <PackageReference Include="NLua" />
   </ItemGroup>
