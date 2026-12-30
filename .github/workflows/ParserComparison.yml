@@ -1,17 +1,11 @@
 # Compare real Windows outputs without running Release or updating .tools.
-# A push trigger lets a fork validate the workflow before it reaches master.
+# Run automatically on the migration branch, including its first push. Keep
+# the 96 full parses opt-in for other branches once available for dispatch.
 name: Parser runtime comparison
 
 on:
   push:
-    branches: ['**']
-    paths:
-      - '.contrib/src/Parser/**'
-      - '.contrib/src/Shared/**'
-      - '.contrib/src/MiniJSON/**'
-      - '.contrib/src/Json/**'
-      - '.contrib/.tools/Parser.exe'
-      - '.github/workflows/ParserComparison.yml'
+    branches: [codex/parser-dotnet-modernization]
   workflow_dispatch:
 
 permissions:
@@ -36,6 +30,15 @@ jobs:
         with:
           dotnet-version: '10.x'
           dotnet-quality: 'ga'
+      # Record the Windows image and installed runtimes separately from the
+      # target framework checks in the build script. Hosted images can change.
+      - name: Record Windows runtime versions
+        shell: pwsh
+        run: |
+          Write-Host "Runner image $env:ImageOS $env:ImageVersion"
+          Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full' |
+            Select-Object Version, Release | Format-List
+          dotnet --list-runtimes
       - name: Run the deployed, rebuilt Framework and .NET 10 Parsers
         shell: pwsh
         run: |
