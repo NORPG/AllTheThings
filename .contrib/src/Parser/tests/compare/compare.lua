@@ -5,6 +5,27 @@ assert(_VERSION == "Lua 5.1", "Parser output checks require Lua 5.1")
 local left, right = assert(arg[1]), assert(arg[2])
 local locales = { "deDE", "frFR", "itIT", "ptBR", "ruRU", "koKR", "esES", "esMX", "zhCN", "zhTW" }
 
+-- Lua 5.1 dumps contain line numbers. If a definition moved in the same
+-- generated file, require identical source lines and check its captures below.
+-- Keep this fallback off the common path so large files are rarely read twice.
+local function definition(folder, info)
+	local stream = assert(io.open(folder .. "/" .. info.source:sub(2), "r"))
+	local body = {}
+	for i = 1, info.lastlinedefined do
+		local line = assert(stream:read("*l"))
+		if i >= info.linedefined then body[#body + 1] = line end
+	end
+	stream:close()
+	return table.concat(body, "\n")
+end
+
+local function sameFunction(a, b)
+	if string.dump(a) == string.dump(b) then return true end
+	local x, y = debug.getinfo(a, "S"), debug.getinfo(b, "S")
+	return x.source == y.source and x.linedefined ~= y.linedefined
+		and definition(left, x) == definition(right, y)
+end
+
 -- Compare both directions to reject lost or newly shared tables. Numeric keys
 -- keep list order. Dictionary insertion order and Simplify's local names do not
 -- matter. Use rawget so locale fallbacks cannot hide a missing translation.
@@ -22,12 +43,13 @@ local function compare(a, b, path, forward, reverse)
 	if kind == "function" then
 		-- Deferred handlers do not run at load time. Compare their code and
 		-- captured values conservatively, using identical chunk names below.
-		assert(string.dump(a) == string.dump(b), path .. " changed a function")
+		assert(sameFunction(a, b), path .. " changed a function")
 		local i = 1
 		while true do
 			local name, av = debug.getupvalue(a, i)
+			local other, bv = debug.getupvalue(b, i)
+			assert(name == other, path .. " changed a captured variable")
 			if not name then break end
-			local _, bv = debug.getupvalue(b, i)
 			compare(av, bv, path .. "." .. name, forward, reverse)
 			i = i + 1
 		end

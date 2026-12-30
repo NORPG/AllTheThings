@@ -124,7 +124,15 @@ function Invoke-Parse([string] $Runtime, [string] $Mode, [int] $Attempt) {
 		$after = Get-InputHashes $data
 		$changes = @{}
 		foreach ($key in $original.Keys + $after.Keys) {
-			if ($original[$key] -cne $after[$key]) { $changes[$key] = $after[$key] }
+			if ($changes.ContainsKey($key) -or $original[$key] -ceq $after[$key]) { continue }
+			$changes[$key] = $after[$key]
+			# Keep rewritten files alongside the hashes so a changed header map
+			# can be inspected after disposal. Deletions only have a null hash.
+			if ($after.ContainsKey($key)) {
+				$copy = Join-Path $report "$Flavor-inputs/$key"
+				[void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($copy))
+				Copy-Item -LiteralPath (Join-Path $data $key) -Destination $copy
+			}
 		}
 		@{
 			commit = $commit
@@ -180,6 +188,9 @@ try {
 	if ($modernConfig.runtimeOptions.tfm -cne 'net10.0' -or
 		![IO.File]::ReadAllText("$build/net481/Parser.exe.config").Contains('.NETFramework,Version=v4.8.1')) {
 		throw 'Expected a .NET Framework 4.8.1 executable and a .NET 10 apphost.'
+	}
+	if ($modernConfig.runtimeOptions.configProperties.'System.Globalization.UseNls' -ne $true) {
+		throw 'Expected .NET 10 to use the same Windows sorting rules as Framework.'
 	}
 	$original = Get-InputHashes $source
 	# Reverse the second pass to keep pairs close in time around calendar boundaries.

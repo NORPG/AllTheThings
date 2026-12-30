@@ -30,6 +30,11 @@
   <ItemGroup>
     <Compile Remove="tests\**\*.cs" />
   </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <!-- Match Framework's Windows collation. ICU changes the order of names
+      with punctuation in WorldDrops and rewrites shared header IDs. -->
+    <RuntimeHostConfigurationOption Include="System.Globalization.UseNls" Value="true" />
+  </ItemGroup>
   <ItemGroup>
     <!-- Modern .NET already provides HttpClient in the shared framework. -->
     <Reference Include="System.Net.Http" Condition="'$(TargetFramework)' == 'net481'" />

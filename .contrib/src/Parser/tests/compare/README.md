@@ -3,7 +3,9 @@
 The [comparison workflow](../../../../../.github/workflows/ParserComparison.yml)
 runs all eight Release flavors on Windows x64. Each job builds the same commit
 in Release with MiniJSON for .NET Framework 4.8.1 and .NET 10. The latter uses
-`-p:ParserNet10=true` and writes outside the deployed tools directory.
+`-p:ParserNet10=true` and writes outside the deployed tools directory. It uses
+Windows NLS to match Framework sorting. The default ICU collation reordered
+World Drops entries and caused Parser to rewrite `shared/constants/headerIDs.lua`.
 
 Each flavor runs twice with each of three executables in each mode. The
 `shipped` executable is the checked-in Parser. Compare it with `net481` to

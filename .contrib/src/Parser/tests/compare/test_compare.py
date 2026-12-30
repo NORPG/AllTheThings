@@ -20,13 +20,13 @@ class OutputChecks(unittest.TestCase):
             for name in ("NameDB.lua", "LocalizationDB.lua", "ReferenceDB.lua"):
                 (db / "Standard" / name).touch()
 
-    def category(self, left, right):
+    def category(self, left, right, right_setup=""):
         """Compare cache registrations with different generated data expressions."""
         name = "Standard/Categories/Example.lua"
-        for db, expr in ((self.a, left), (self.b, right)):
+        for db, expr, setup in ((self.a, left, ""), (self.b, right, right_setup)):
             (db / name).write_text(
                 'local _, app = ...\napp.AddEventHandler("OnBuildDataCache", function(c)\n'
-                'local ref = { 42 }\nc[1] = ' + expr + '\nend)\n', encoding="utf-8")
+                'local ref = { 42 }\n' + setup + 'c[1] = ' + expr + '\nend)\n', encoding="utf-8")
         return compare_files(self.a, self.b, [name])
 
     def test_equivalent_data(self):
@@ -43,6 +43,15 @@ class OutputChecks(unittest.TestCase):
         ):
             with self.subTest(a=a, b=b):
                 self.assertIn(reason, " ".join(self.category(a, b)))
+
+    def test_callbacks(self):
+        """Accept shifted lines, but reject a different function body or captured value."""
+        callback = "function() return ref[1] end"
+        moved = "-- generated comment\n"
+        self.assertEqual(self.category(callback, callback, moved), [])
+        changed = self.category(callback, callback.replace("[1]", "[2]"), moved)
+        self.assertIn("changed a function", " ".join(changed))
+        self.assertIn("differs", " ".join(self.category(callback, callback, "ref[1] = 41\n")))
 
     def test_xml_and_paths(self):
         """Accept XML indentation, but reject changed load order or a missing file."""
