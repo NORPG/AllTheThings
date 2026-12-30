@@ -32,6 +32,11 @@ $configs = @{
 }
 if ($Flavor -cnotin $configs.Keys) { throw "Unknown release flavor: $Flavor" }
 $root = (Resolve-Path "$PSScriptRoot/../../../../..").ProviderPath
+# A manual Windows run must be traceable to the same checkout as a CI run.
+$commit = git -C $root rev-parse HEAD
+if ($LASTEXITCODE -ne 0 -or ($env:GITHUB_SHA -and $commit -cne $env:GITHUB_SHA)) {
+	throw 'Expected a checkout of the commit under test.'
+}
 $source = Join-Path $root '.contrib/.db'
 $project = Join-Path $root '.contrib/src/Parser/Parser.csproj'
 $result = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
@@ -122,7 +127,7 @@ function Invoke-Parse([string] $Runtime, [string] $Mode, [int] $Attempt) {
 			if ($original[$key] -cne $after[$key]) { $changes[$key] = $after[$key] }
 		}
 		@{
-			commit = $env:GITHUB_SHA
+			commit = $commit
 			sdk = $sdk
 			os = [Environment]::OSVersion.VersionString
 			timeZone = [TimeZoneInfo]::Local.Id

@@ -95,7 +95,7 @@ def compare_files(a, b, changed):
     return failures
 
 
-def compare_mode(directory, summary, table):
+def compare_mode(directory, summary, table, commit):
     """Verify six complete runs and compare migration, deployment and repeat pairs."""
     hashes = {}
     runs = {}
@@ -106,7 +106,7 @@ def compare_mode(directory, summary, table):
         reports = {}
         for flavor in FLAVORS:
             report = json.loads((run / "reports" / f"{flavor}.json").read_text(encoding="utf-8"))
-            if report["exitCode"] or report["commit"] != os.getenv("GITHUB_SHA"):
+            if report["exitCode"] or report["commit"] != commit:
                 raise ValueError(f"Failed parse or wrong commit: {run}/{flavor}")
             reports[flavor] = report
         runs[label] = reports
@@ -139,14 +139,18 @@ def compare_mode(directory, summary, table):
 
 def main(folder):
     """Produce a reviewable summary. Missing artifacts, failed tests or uncertain data fail CI."""
+    # Local review of downloaded artifacts has no GITHUB_SHA. Require the
+    # matching checkout so the TOCs and test code describe the same commit.
+    commit = os.getenv("GITHUB_SHA") or subprocess.check_output(
+        ["git", "rev-parse", "HEAD"], cwd=REPO, text=True).strip()
     summary = folder / "summary"
     summary.mkdir(exist_ok=True)
     table = [
-        "## Windows Parser comparison", "",
+        "## Windows Parser comparison", "", f"Commit `{commit}`", "",
         "| Mode | Baseline | Candidate | Files | Files with byte differences | Result |",
         "| --- | --- | --- | ---: | ---: | --- |",
     ]
-    results = {mode: compare_mode(folder / mode, summary, table) for mode in MODES}
+    results = {mode: compare_mode(folder / mode, summary, table, commit) for mode in MODES}
     table.extend(["", "The Lua 5.1 checks use simulated client APIs and do not run WoW.", ""])
     (summary / "report.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
     (summary / "report.md").write_text("\n".join(table), encoding="utf-8")

@@ -15,8 +15,9 @@ Each invocation starts with a fresh copy of the inputs and an empty output tree.
 The `windows-parser-*` artifacts contain generated databases, process logs,
 input changes, timings and environment details. The `parser-comparison` artifact
 contains file hashes and Markdown and JSON reports. To repeat the checks on
-a case-sensitive Linux checkout with Python 3 and Lua 5.1, merge the eight
-Windows artifact directories and run from the repository root.
+a case-sensitive Linux checkout with Python 3 and Lua 5.1, check out the exact
+commit shown in the report. Merge the eight Windows artifact directories and
+run from the repository root.
 
 ```sh
 python3 .contrib/src/Parser/tests/compare/compare.py /path/to/merged-artifacts
